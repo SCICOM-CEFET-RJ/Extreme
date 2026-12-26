@@ -8,3 +8,7 @@ This repository is based on the papers:
 ### Folders 
 - evt_classifier - https://github.com/shuaidahe/EVT-Classifier
 - GPD_GEV_Classifiers - https://github.com/thaoshibe/GPD_GEV_Classifiers
+
+## Wind turbine forecasting
+
+See the [explainable wind benchmark](wind_xai/README.md) for code, tests, and aggregate results.
